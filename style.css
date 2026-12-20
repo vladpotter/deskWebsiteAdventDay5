@@ -63,10 +63,10 @@ section {
 }
 
 #bottom-drawer {
-    top: 24px;
+    top: calc(125% - 105px);
     left: 80px;
     width: 300px;
-    height: 185px;
+    height: 125px;
     padding-top: 30px;
 }
 .notebook {
@@ -190,7 +190,7 @@ aside a:hover {
 }
 
 #bottom-drawer:hover {
-    transform: translateY(135px);
+    transform: translateY(100px);
 }
 
 #left-drawer {
@@ -204,5 +204,18 @@ aside a:hover {
  
 #left-drawer:hover {
     transform: translateX(-165px);
+}
+
+#right-drawer {
+    top: 25px;
+    left: 375px;
+    width: 220px;
+    height: 300px;
+    padding-left: 30px;
+    padding-right: 32px;
+}
+ 
+#right-drawer:hover {
+    transform: translateX(165px);
 }
  
